@@ -6,7 +6,7 @@ import static org.hamcrest.Matchers.hasItems;
 import static org.hamcrest.Matchers.is;
 
 import jakarta.ws.rs.core.MediaType;
-import org.apache.http.HttpStatus;
+import org.apache.hc.core5.http.HttpStatus;
 import org.example.realworldapi.AbstractIT;
 import org.junit.jupiter.api.Test;
 
