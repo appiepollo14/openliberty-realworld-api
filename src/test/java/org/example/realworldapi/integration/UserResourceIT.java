@@ -6,7 +6,7 @@ import static org.hamcrest.Matchers.*;
 
 import jakarta.ws.rs.core.MediaType;
 import java.util.UUID;
-import org.apache.http.HttpStatus;
+import org.apache.hc.core5.http.HttpStatus;
 import org.example.realworldapi.AbstractIT;
 import org.example.realworldapi.application.web.model.request.UpdateUserRequest;
 import org.example.realworldapi.application.web.model.request.UpdateUserRequestWrapper;

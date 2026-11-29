@@ -8,7 +8,7 @@ import static org.hamcrest.Matchers.hasKey;
 import jakarta.ws.rs.core.MediaType;
 import java.util.Arrays;
 import java.util.List;
-import org.apache.http.HttpStatus;
+import org.apache.hc.core5.http.HttpStatus;
 import org.example.realworldapi.AbstractIT;
 import org.example.realworldapi.application.web.model.request.*;
 import org.example.realworldapi.infrastructure.repository.entity.ArticleEntity;
